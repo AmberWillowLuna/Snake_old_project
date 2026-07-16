@@ -1,0 +1,30 @@
+1Apple - Simple fruit +1 score +1 length
+1Coconut - So fat! +2 score +3 length
+0Orange - Tastier than apple +1 score +1 length
+1Carrot- It painted one of my segment! +1 score +1 length
+1Dragonfruit - Amazing! Magical! +4 score +2 length
+1GoldenApple - I think it is not from this world... +5 score +2 length
+0Cacti - It bites me back! -1 length
+1Raspberry - Mmmmmmm +3 score +3 length
+1Blueberry - Slowly turns me into an alien! +1 score +1 length
+1Colorberry - Am I a rainbow now? +1 score +1 length
+1Lemon - So sour I turned away! +1 score +1 length
+0Watermelon - It's mostly water +1 score
+0Wildberry - What even is that? (+20 score or +20 length)
+1Banana mochi - Banana what? if score < 20 -> double the score and +sqrt(score) length else +1 score +1 length
+1Good start - eat your first fruit
+1Dinner time! - eat 20 fruits in one game *
+0Feast - eat 50 fruits in one game
+1Easy peasy - get 1 point in one game
+1Grinding! - get 30 points in one game
+1Pro snake! - get 100 points in one game *
+0Mastery. - get 200 points in one game
+1Hardcore gaming - play on hard & speed
+0Insanity! - get 100 points on hard & speed
+0Collector - Eat every type of fruit!
+0It bite me back! - eat 3 cacti
+1Sssss so sour I turned to dust! - die after eating lemon
+0Coconut nut is a gigant nut - eat 5 coconuts
+1Over the rainbow - eat 2 colorberries in a row
+0Unlucky - get +20 length from wildberry
+1This is cool! - double the score using banana mochi 
